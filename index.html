@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ky">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TravelKG ✈️</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
+    <style>
+      *{box-sizing:border-box;margin:0;padding:0}
+      body{font-family:'Inter',sans-serif;background:#f0f9ff;color:#0f172a;-webkit-font-smoothing:antialiased}
+      ::-webkit-scrollbar{width:5px}::-webkit-scrollbar-track{background:#e0f2fe}::-webkit-scrollbar-thumb{background:#7dd3fc;border-radius:99px}
+      @keyframes fadeUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+      @keyframes fadeIn{from{opacity:0}to{opacity:1}}
+      @keyframes scaleIn{from{opacity:0;transform:scale(.93)}to{opacity:1;transform:scale(1)}}
+      @keyframes spin{to{transform:rotate(360deg)}}
+      @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+      .au{animation:fadeUp .4s ease both}
+      .ai{animation:fadeIn .25s ease both}
+      .as{animation:scaleIn .3s cubic-bezier(.34,1.56,.64,1) both}
+      .sp{animation:spin .75s linear infinite}
+      .fl{animation:float 3s ease-in-out infinite}
+      .d1{animation-delay:0ms}.d2{animation-delay:70ms}.d3{animation-delay:140ms}.d4{animation-delay:210ms}
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
